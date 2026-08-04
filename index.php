@@ -47,6 +47,7 @@ if (isset($_GET['msg']) && $_GET['msg'] === 'login_required')
     $error = 'Necesitás iniciar sesión para acceder.';
 ?>
 <!DOCTYPE html>
+
 <html lang="es" data-theme="dark">
 <head>
   <meta charset="UTF-8">
@@ -98,7 +99,7 @@ if (isset($_GET['msg']) && $_GET['msg'] === 'login_required')
       </div>
       <div class="form-check mb-2">
         <input type="checkbox" id="remember" name="remember" value="1">
-        <label for="remember">Recordar mi sesión por 30 días</label>
+        <label for="remember">Recordar sesión por 30 días</label>
       </div>
       <button type="submit" class="btn btn-primary btn-full">
         Entrar a la Biblioteca →
