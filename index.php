@@ -134,7 +134,7 @@ if (isset($_GET['msg']) && $_GET['msg'] === 'login_required')
     </form>
 
     <p class="text-sm text-muted mt-2" style="text-align:center">
-      Al registrarte aceptás las condiciones de uso.
+      Al registrarte leés completamente las condiciones de uso, entendiendolas y aceptándolas.
     </p>
   </div>
 </main>
